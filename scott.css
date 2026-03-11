@@ -1,0 +1,95 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  height: 100vh;
+  background: linear-gradient(57deg, #cddeff, #81a9ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pai{
+  width:800px;
+  height:550px;
+  background:white;
+  border-radius:20px;
+  display:flex;
+  overflow:hidden;
+  box-shadow: 0 0 10px rgb(131, 131, 131);
+}
+
+.card{
+  width:50%;
+  padding:40px;
+}
+
+.card h1{
+  color:#2962ff;
+}
+
+.card input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+.card button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:none;
+  border-radius:8px;
+  background:#3168ff;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: rgb(37, 37, 255);
+}
+.barrinha{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+}
+
+.linha{
+  flex:1;
+  height:1px;
+  background:#ccc;
+}
+
+.social{
+  display:flex;
+  gap:10px;
+}
+
+.social button{
+  background:#eee;
+  color:black;
+  border-radius: 40px;
+}
+.social button:hover {
+  background-color: rgb(186, 186, 186);
+}
+
+.imagem{
+  width:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.imagem img{
+  width:80%;
+}
+.login{
+  font-size: 14px;
+  text-align: center;
+}
